@@ -3,6 +3,9 @@
 Instalacja `notebooklm-mcp-cli` na serwerze VPS (Ubuntu/Debian) z obsługą sesji przez wirtualny ekran.
 
 ---
+Wideo instrukcja:
+https://youtu.be/2yy1rhg7OSo
+---
 
 **Ze względów bezpieczeństwa polecam NIE logować się na główne konto Google.**
 
